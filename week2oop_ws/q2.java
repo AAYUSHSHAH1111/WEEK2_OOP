@@ -1,0 +1,28 @@
+package week2oop_ws;
+
+class Person {
+    void displayInfo() {
+        System.out.println("Person info");
+    }
+}
+
+class Employee extends Person {
+    void displayRole() {
+        System.out.println("Employee");
+    }
+}
+
+class Manager extends Employee {
+    void displayDepartment() {
+        System.out.println("Management");
+    }
+}
+
+public class q2 {
+    public static void main(String[] args) {
+        Manager m = new Manager();
+        m.displayInfo();
+        m.displayRole();
+        m.displayDepartment();
+    }
+}
